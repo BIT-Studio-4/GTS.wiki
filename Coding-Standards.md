@@ -1,0 +1,13 @@
+## Back End
+[app dev rubric](https://github.com/otago-polytechnic-bit-courses/ID607001-intro-app-dev-concepts/blob/s1-24/assessments/practical/practical-marking-rubric.md)
+
+## Front End
+[intro algo rubric](https://github.com/JosiahHunt/ID623001-introduction-to-algorithmic-problem-solving/blob/main/resources/rubrics/portfolio-rubric.docx)
+
+## Naming Conventions
+### C#
+- Variables: camelCase
+- Functions: PascalCase
+- Constants: SCREAMING_SNAKE_CASE
+### Github
+- Branches: kebab-case
