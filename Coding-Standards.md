@@ -3,6 +3,8 @@
 
 ## Front End
 [intro algo rubric](https://github.com/JosiahHunt/ID623001-introduction-to-algorithmic-problem-solving/blob/main/resources/rubrics/portfolio-rubric.docx)
+[SerializeField] private VS public: use public for unimportant variables
+Use accessors for getting variables from external classes
 
 ## Naming Conventions
 ### C#
