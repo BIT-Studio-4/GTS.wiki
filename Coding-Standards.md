@@ -8,8 +8,13 @@ Use accessors for getting variables from external classes
 
 ## Naming Conventions
 ### C#
+- Functions/Classes: PascalCase
 - Variables: camelCase
-- Functions: PascalCase
 - Constants: SCREAMING_SNAKE_CASE
+- Class Instance: PascalCase
+- Accessor: PascalCase
+### Unity
+- Objects: Plain Text
+- Scripts: PascalCase
 ### Github
 - Branches: kebab-case
