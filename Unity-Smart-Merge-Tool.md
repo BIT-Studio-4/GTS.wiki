@@ -20,7 +20,7 @@ Once this is done you only need to do it once when you clone the repo to your co
 
 Instead of clicking merge in GitHub like you would with a lot of things. In the command line, use git checkout to switch to the branch you want to merge into. This will probably be the staging branch. Next, use the command `git merge` and specify the name of the other branch to bring into this branch. For example if I wanted to merge the branch called `new-feature-branch` into `staging`. I would use the commands `git fetch`, then `get checkout staging`, then finally `git merge new-feature-branch`.
 
-### Fixing Merge Conflicts
+### Fixing merge conflicts
 
 Once you have done this it will most likely create merge conflicts but you don't want to try and fix these manually. If there are none you can skip this step. Make sure you have the merge tool setup. If you have already done it you don't need to do it again. Now you can run the command `git mergetool` and it should fix all the issues it can automatically. If not bring it up we will figure out how to fix this when it happens. Quote from the unity-merge-tool github
 "If there is a conflict that needs human input, the fallback tool (i.e: Preforce) will run and show the conflicts that need resolving (don't forget to save your changes and then close). If you don't have a fallback tool, you'll just get a message stating this, but you'll still be able to resolve the conflitcs in your editor." You will need then to run the command `git add --all` or `git add .` or `git add name-of-files` if you want to be specific. This is in order to save the changes made by the merge tool, and then `git merge --continue` to complete the merge.
