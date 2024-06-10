@@ -61,4 +61,4 @@ It will be in github's versions to find later.
 # Resources
 The above standards use these rubrics as inspiration: 
 - [ID623001 Introduction to Algorithmic Problem Solving](https://github.com/JosiahHunt/ID623001-introduction-to-algorithmic-problem-solving/blob/main/resources/rubrics/portfolio-rubric.docx)
-- [Introductory Application Development Concepts](https://github.com/otago-polytechnic-bit-courses/ID607001-intro-app-dev-concepts/blob/s1-24/assessments/practical/practical-marking-rubric.md)
+- [ID607001 Introductory Application Development Concepts](https://github.com/otago-polytechnic-bit-courses/ID607001-intro-app-dev-concepts/blob/s1-24/assessments/practical/practical-marking-rubric.md)
