@@ -1,10 +1,10 @@
-# Back End
+# Back End (API Javascript, Prisma)
 ## shit will be written here soon
 you just have to wait
 
 <br/><br/><br/>
 
-# Front End
+# Front End (Unity and C#)
 ## Code Structure
 - Use methods/functions that already exist, instead of coding your own, <br/> 
 eg. use any of the [Mathf](https://docs.unity3d.com/ScriptReference/Mathf.html) functions before making your own
@@ -39,6 +39,93 @@ But don't remove flexibility by naming the variable what it's value is, eg. don'
 - Please delete these lines of code, and if its a whole script, talk to the team first.
 - If it needs to be saved somewhere but not used now, commit it, delete the code, then recommit. <br/>
 It will be in github's versions to find later.
+
+
+<br/><br/><br/>
+
+
+# Github
+## Cool Markdown Doc Features 
+(please note that using some of the html code may make other non-plain text parts malfunction) <br/><br/><br/>
+
+### Automatically hide text/code with a heading and drop-down arrow 
+```html
+<details>
+  <summary> Heading of hidden things </summary> 
+  [hidden things go here] 
+</details>
+```
+<details> <summary> Heading of hidden things </summary> [hidden things go here] </details>
+<br/>
+
+### unordered markdown lists
+```
+- list item
+  - sub list item
+    - sub sub list item
+- list item
+```
+* list item
+  - sub list item
+    * sub sub list item
+* list item
+<br/>
+
+### ordered html lists
+this works with unordered `<ul>` lists too, but its more efficient to use markdown
+```html
+<ol>
+  <li> list item </li>
+  <ol> 
+    <li> sub list item </li> 
+    <ol> 
+      <li> sub sub list item </li> 
+    </ol>
+  </ol>
+</ol>
+```
+<ol>
+  <li> list item </li>
+  <ol> 
+    <li> sub list item </li> 
+    <ol> 
+      <li> sub sub list item </li> 
+    </ol>
+  </ol>
+</ol>
+<br/>
+
+### checkboxes
+```
+- [ ] is unchecked
+- [x] is checked
+```
+- [ ] is unchecked
+- [x] is checked
+<br/>
+
+### quoting code (inline quotes and code blocks)
+```
+`this is an inline code quote`
+```
+`this is an inline code quote`
+
+languages that work include `c#` and `js`
+````
+```c#
+[codeHere]
+```
+````
+```c#
+int num = 0;
+if (num == 1)
+{
+  num = 0;
+}
+```
+
+
+
 
 <br/><br/><br/>
 
