@@ -28,7 +28,8 @@
   <h2>Development</h2>
   <h3>What went well</h3>
   <ul>
-    <li></li>
+    <li>Setting up Unity Smart Merge</li>
+    <li>Setting up the API and Database went smoothly</li>
   </ul>
   <h3>Problems</h3>
   <ul>
@@ -36,6 +37,16 @@
       assuming two different owners of repos could link to the same project on a free account<br>
       ~ solved by making two repos on one account 
     </li>
+    <li>Input System did not work on install, needed an update (from default install version) to work</li>
+    <li>Getting the character controller to move relative to local rotation, not using world axis</li>
+  </ul>
+
+  <h2>New Priorities</h2>
+  <ul>
+    <li>API tables to represent the game</li>
+    <li>Start developing CRUD for tables</li>
+    <li>Greybox a scene to play in</li>
+    <li>Make prototype 3D models</li>
   </ul>
 
 </details>
