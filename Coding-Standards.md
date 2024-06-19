@@ -5,6 +5,19 @@ you just have to wait
 <br/><br/><br/>
 
 # Front End (Unity and C#)
+## Naming Conventions
+### C#
+- Classes: PascalCase
+- Methods: PascalCase
+- Variables: camelCase
+- Constants: SCREAMING_SNAKE_CASE
+- Class Instance: PascalCase
+- Accessor: PascalCase
+### Unity
+- Objects: Plain Text
+- Scripts: PascalCase
+<br/>
+
 ## Code Structure
 - Use methods/functions that already exist, instead of coding your own, <br/> 
 eg. use any of the [Mathf](https://docs.unity3d.com/ScriptReference/Mathf.html) functions before making your own
@@ -17,6 +30,7 @@ Make sure code is indented (tabbed) correctly and give each chunk of code an emp
 eg. anything that needs a code comment should have a gap around it
 - Allow for modularity with inheritance, polymorphism, abstraction and method overloading. <br/> 
 This also makes the code more dry and less spaghetti
+<br/>
 
 ## Variable Usage
 - Don't hard-code values if they could be changed in Unity Editor later. <br/>
@@ -27,12 +41,14 @@ but they should be variables so if there is ever a need to bug test with the wei
 But don't remove flexibility by naming the variable what it's value is, eg. don't code `blue = rgb(0, 0, 255)`
 - Any variable that is needed in another script should have a public accessor, eg. player's spawn location
 - ***[SerializeField] private VS public: use public for unimportant variables. we need to discuss this cause i dont know exactly when we should be using each, unless its only public accessors and everything else is serialised private (including references to other classes)***
+<br/>
 
 ## Code Commenting
 - At the top of each class a brief summary of what the class is for and the main functions is has (if any)
 - Each method should have a short sentence explaining what it does (especially for the larger methods)
 - Large chunks of code within methods that might be confusing should have a comment explaining it
 - Code that looks repeated, but has small differences should have comments explaining the differences, <br/> eg. checking nodes NESW of the current node
+<br/>
 
 ## Unused, Unneeded and/or Dead Code
 - Don't leave random bits of code commented out and methods coded but never called.
@@ -45,6 +61,12 @@ It will be in github's versions to find later.
 
 
 # Github
+
+## Naming Conventions
+- Branches: kebab-case
+- Wiki Pages: Capitalise Each Word
+<br/>
+
 ## Cool Markdown Doc Features 
 (please note that using some of the html code may make other non-plain text parts malfunction) <br/><br/><br/>
 
@@ -123,26 +145,6 @@ if (num == 1)
   num = 0;
 }
 ```
-
-
-
-
-<br/><br/><br/>
-
-# Naming Conventions
-## C#
-- Classes: PascalCase
-- Methods: PascalCase
-- Variables: camelCase
-- Constants: SCREAMING_SNAKE_CASE
-- Class Instance: PascalCase
-- Accessor: PascalCase
-## Unity
-- Objects: Plain Text
-- Scripts: PascalCase
-## Github
-- Branches: kebab-case
-
 <br/><br/><br/>
 
 # Resources
