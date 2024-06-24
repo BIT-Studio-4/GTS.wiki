@@ -1,7 +1,7 @@
 ### Week 1
-Monday~ Sprint Plan - designating tasks (1 per person)
+Monday~ Sprint Plan - designating tasks (1 per person) <br/>
 Thursday~ check in
 ### Week 2
-Tuesday~ Final day for coding, reviews begin
-Thursday~ Final day for non-code tasks
+Tuesday~ Final day for coding, reviews begin <br/>
+Thursday~ Final day for non-code tasks <br/>
 Friday~ Deploy, review and retrospective
