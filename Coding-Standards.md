@@ -70,7 +70,9 @@ It will be in github's versions to find later.
 ## Cool Markdown Doc Features 
 (please note that using some of the html code may make other non-plain text parts malfunction) <br/><br/><br/>
 
-### Automatically hide text/code with a heading and drop-down arrow 
+### Hide text/code with a heading and drop-down arrow 
+If you want the contents to be automatically hidden: `<details>` <br/>
+If you want the contents to be visible, but the option of hiding: `<details open>`
 ```html
 <details>
   <summary> Heading of hidden things </summary> 
@@ -80,7 +82,7 @@ It will be in github's versions to find later.
 <details> <summary> Heading of hidden things </summary> [hidden things go here] </details>
 <br/>
 
-### unordered markdown lists
+### Unordered lists
 ```
 - list item
   - sub list item
@@ -93,31 +95,7 @@ It will be in github's versions to find later.
 * list item
 <br/>
 
-### ordered html lists
-this works with unordered `<ul>` lists too, but its more efficient to use markdown
-```html
-<ol>
-  <li> list item </li>
-  <ol> 
-    <li> sub list item </li> 
-    <ol> 
-      <li> sub sub list item </li> 
-    </ol>
-  </ol>
-</ol>
-```
-<ol>
-  <li> list item </li>
-  <ol> 
-    <li> sub list item </li> 
-    <ol> 
-      <li> sub sub list item </li> 
-    </ol>
-  </ol>
-</ol>
-<br/>
-
-### checkboxes
+### Checkboxes
 ```
 - [ ] is unchecked
 - [x] is checked
@@ -126,13 +104,13 @@ this works with unordered `<ul>` lists too, but its more efficient to use markdo
 - [x] is checked
 <br/>
 
-### quoting code (inline quotes and code blocks)
+### Quoting code (inline quotes and code blocks)
 ```
 `this is an inline code quote`
 ```
 `this is an inline code quote`
 
-languages that work include `c#` and `js`
+languages that work include `c#`, `js` and `bash`
 ````
 ```c#
 [codeHere]
