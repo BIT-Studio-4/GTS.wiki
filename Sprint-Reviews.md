@@ -50,3 +50,52 @@
   </ul>
 
 </details>
+
+<details>
+  <summary>Sprint 2 (June 17 - June 30)</summary>
+
+  <h2>Priorities</h2>
+  <h3>Done</h3>
+  <ul>
+    <li>Prototype 3D models</li>
+    <li>User table and endpoints in API</li>
+    <li>Greyboxed scene outline</li>
+    <li>Definition of done</li>
+    <li>Concept art</li>
+    <li>Set up wiki</li>
+    <li>Create README</li>
+  </ul>
+
+  <h3>In Progress</h3>
+  <ul>
+    <li>Create coding standards</li>
+    <li>Brainstorm game ideas</li>
+  </ul>
+
+  <h3>Not Started</h3>
+  <ul>
+    <li>Create Game Manager object</li>
+  </ul>
+  
+  <h2>Development</h2>
+  <h3>What went well</h3>
+  <ul>
+    <li>Developing the User table and it's endpoints was easy</li>
+    <li>Using the concept art to greybox the scene was very straightforward and smooth.</li>
+  </ul>
+  <h3>Problems</h3>
+  <ul>
+    <li>Accidentally merged a PR to main, requiring a second PR to fix</li>
+  </ul>
+
+  <h2>New Priorities</h2>
+  <ol>
+    <li>Finish brainstorming general game ideas</li>
+    <li>Create user stories for game ideas</li>
+    <li>Early feature brainstorming</li>
+    <li>Start delegating and developing game features</li>
+    <li>API tables to represent the game and it's features</li>
+    <li>Start developing CRUD for game tables</li>
+  </ol>
+
+</details>
