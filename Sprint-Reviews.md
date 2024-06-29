@@ -82,10 +82,14 @@
   <ul>
     <li>Developing the User table and it's endpoints was easy</li>
     <li>Using the concept art to greybox the scene was very straightforward and smooth.</li>
+    <li>Creating low poly 3D models, simple</li>
+    <li>Cherry picking cool features from several 3rd party READMEs</li>
   </ul>
   <h3>Problems</h3>
   <ul>
     <li>Accidentally merged a PR to main, requiring a second PR to fix</li>
+    <li>Used wrong naming conventions mixed with sometimes using correct ones</li>
+    <li>Pushed commits onto wrong branch, recommiting changes on the correct branch</li>
   </ul>
 
   <h2>New Priorities</h2>
