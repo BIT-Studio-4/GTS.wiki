@@ -16,3 +16,12 @@
 ***
 </details>
 
+
+<details>
+  <summary> 28th June 2024 - PR review and Sprint Review </summary>
+  4:30pm - 6:30pm <br/>
+  Attendees: John, Josh, Christian, Keyra (all online) <br/>
+  Unexplained Absence: Matt, Jenna
+
+***
+</details>
