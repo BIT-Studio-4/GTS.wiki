@@ -36,6 +36,6 @@
 <ul>
   <li> We should plan exact meeting times, even if they last only this sprint </li>
   <li> A transcribing bot has been added to discord to improve meeting minutes</li>
-
+</ul>
 ***
 </details>
