@@ -15,9 +15,34 @@
 
   <h3>Action plan</h3>
   <ul>
-    <li>Pick a scrummaster</li>
+    <li>Pick a Scrum Master</li>
     <li>Have deadlines</li>
     <li>Hold teammates accountable</li>
     <li>More peer coding && body doubling</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Sprint 2 (June 17 - June 30)</summary>
+
+  <h3>What went well</h3>
+  <ul>
+    <li>Paid attention to deadlines</li>
+    <li>Delegating tasks</li>
+    <li>Working in the same room as each other</li>
+    <li>Notifying each other when completing Github tasks</li>
+  </ul>
+
+  <h3>Areas for improvement</h3>
+  <ul>
+    <li>Getting everyone involved in code and/or front end</li>
+    <li>Meeting deadlines and not scrambling to finish things post-deadline</li>
+  </ul>
+
+  <h3>Action plan</h3>
+  <ul>
+    <li>Pick a Scrum Master</li>
+    <li>More peer coding && body doubling!!</li>
+    <li>Set up an IRL meeting or two</li>
   </ul>
 </details>
