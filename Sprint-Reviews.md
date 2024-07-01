@@ -103,3 +103,39 @@
   </ol>
 
 </details>
+
+<details>
+  <summary>Sprint 3 (July 1 - July 14)</summary>
+
+  <h2>Priorities</h2>
+  <h3>Done</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+
+  <h3>In Progress</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+
+  <h3>Not Started</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+  
+  <h2>Development</h2>
+  <h3>What went well</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+  <h3>Problems</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+
+  <h2>New Priorities</h2>
+  <ol>
+    <li>---</li>
+  </ol>
+
+</details>
