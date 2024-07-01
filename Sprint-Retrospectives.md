@@ -46,3 +46,22 @@
     <li>Set up an IRL meeting or two</li>
   </ul>
 </details>
+
+<details>
+  <summary>Sprint 3 (July 1 - July 14)</summary>
+
+  <h3>What went well</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+
+  <h3>Areas for improvement</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+
+  <h3>Action plan</h3>
+  <ul>
+    <li>---</li>
+  </ul>
+</details>
