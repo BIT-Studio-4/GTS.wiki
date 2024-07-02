@@ -1,9 +1,3 @@
-# Back End (API Javascript, Prisma)
-## shit will be written here soon
-you just have to wait
-
-<br/><br/><br/>
-
 # Front End (Unity and C#)
 ## Naming Conventions
 ### C#
@@ -56,6 +50,116 @@ But don't remove flexibility by naming the variable what it's value is, eg. don'
 - If it needs to be saved somewhere but not used now, commit it, delete the code, then recommit. <br/>
 It will be in github's versions to find later.
 
+<br/><br/><br/>
+
+
+# Back End (API Javascript, Prisma)
+## Naming and style conventions
+* Names that illustrate a file, variable or function's purpose.
+* camelCase for all names.
+* All lines should end with `;`.
+* Functions should be arrow functions over traditionally declared functions.
+```js 
+// Correct
+const exampleFunction = () => {
+  // ...
+};
+
+// Incorrect
+function exampleFunction() {
+  // ...
+}
+```
+* Files should follow the module style over the older commonjs.
+```js
+// Correct
+import exampleMethod from "exampleLibrary";
+
+// Incorrect
+const exampleMethod = require("exampleLibrary");
+```
+<br/>
+
+## Using least complex or convoluted approach to solutions
+* If there is a built in method that does what you're intending, use that instead.
+* Don't over complicate solutions and use the minimum viable solution.
+<br/>
+
+## Modularity
+* Every file or method should only have one specific role (separation of concerns). E.g., controllers in one file and routes in another. Even though these will link together they accomplish different roles and should be separated.
+* Keep the code DRY (don't repeat yourself).
+<br/>
+
+## Validation in CRUD methods
+* Use correct [HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status) for each response.
+* If the response requires JSON information, use the following keys:
+  * "msg" for a description of the response, e.g., `"Successfully created new user!"`.
+  * "data" for the JSON data requested, e.g., `{ "data": newUser }`.
+* Check the request contains the correct JSON `Content-Type` header.
+```js
+const createUser = async (req, res) => {
+  try {
+    contentType = req.headers["content-type"];
+    if (!contentType || contentType !== "application/json") return res.status(400).json({ "msg": "Invalid Content-Type. Expected 'application/json'." });
+
+    // ...
+
+  } catch (err) {
+
+    // ...
+
+  }
+};
+```
+* Every request handler dealing with specific records should check it exists before continuing, even during creation.
+```js
+const createUser = async (req, res) => {
+  try {
+
+    // ...
+    
+    const user = await prisma.user.findUnique({
+      "where": { "username": String(req.body.username) },
+    });
+    
+    if (user) return res.status(403).json({ "msg": `Username: ${req.body.username} is already taken.` });
+
+    // ...
+
+  } catch (err) {
+
+    // ...
+
+  }
+};
+```
+<br/>
+
+## Routes
+* If the route is nested within another route, add a reference to the new route within the existing routes file instead of creating a new route for that specific case. 
+```js 
+// Correct
+// Inside of api/my/index.js
+router.use("/user", userRoutes);
+// Inside of api/index.js
+router.use("/users", usersRoutes);
+
+// Incorrect
+// Inside of api/index.js
+router.post("/my/user", createUser);
+router.get("/users", getUsers);
+router.get("/my/user", getUser);
+router.update("/my/user", updateUser);
+router.delete("/my/user", deleteUser);
+```
+<br/>
+
+## Documentation
+* If there is a method that is potentially confusing or does something weird, document it. This makes it easier to understand intent later.
+<br/>
+
+## Unused code
+* All code created must be intended for immediate use when created. E.g., don't create a method that may help in future if it isn't actively being used now.
 
 <br/><br/><br/>
 
