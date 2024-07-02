@@ -33,8 +33,9 @@ Instead make them private serialised variables with `[SerializeField] private ..
 but they should be variables so if there is ever a need to bug test with the weights, we can change them easily
 - Name variables effectively. Be specific to the thing you're naming, eg. `Player` instead of `Object`. <br/> 
 But don't remove flexibility by naming the variable what it's value is, eg. don't code `blue = rgb(0, 0, 255)`
-- Any variable that is needed in another script should have a public accessor, eg. player's spawn location
-- ***[SerializeField] private VS public: use public for unimportant variables. we need to discuss this cause i dont know exactly when we should be using each, unless its only public accessors and everything else is serialised private (including references to other classes)***
+- Any variable that is needed in another script should be private but also have a public accessor, eg. player's spawn location
+  - Add `[HideInInspector]` if the Unity Editor should not have access to change it. 
+- Any variable that is needed in Unity Editor that is private, add `[SerializeField]`
 <br/>
 
 ## Code Commenting
