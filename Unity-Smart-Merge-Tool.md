@@ -14,6 +14,8 @@ You will need to do this every time you clone the repo as it doesn't save into G
 	trustExitCode = false
 	cmd = '<path to UnityYAMLMerge>' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
 ```
+Where it says `<path to UnityYAMLMerge>` you need to find the `UnityYAMLMerge.exe` file where the Unity version you are using is installed and then go into `'[V# ersionGoesHere]/Editor/Data/Tools/UnityYAMLMerge.exe'`, the full link should look something like this e.g `'C:/Program Files/Unity/Hub/Editor/2023.2.8f1/Editor/Data/Tools'`. (Make sure they are forward ticks or else it will treat them as special characters.)
+
 Once this is done you only need to do it once when you clone the repo to your computer.
 
 ### Merging into branch
