@@ -48,7 +48,33 @@
 </details>
 
 <details>
-  <summary>Sprint 3 (July 1 - July 14)</summary>
+<summary>Sprint 3 (July 1 - July 14)</summary>
+
+  <h3>What went well</h3>
+  <ul>
+    <li>Started doing standup meetings</li>
+    <li>Everyone was involved in Unity work</li>
+    <li>Meetings were semi regular</li>
+    <li>Began planning meetings less spontaneously for the inclusion of teammates</li>
+  </ul>
+
+  <h3>Areas for improvement</h3>
+  <ul>
+    <li>Documentation was ignored</li>
+    <li>Communication</li>
+    <li>Meeting times are still unstructured</li>
+  </ul>
+
+  <h3>Action plan</h3>
+  <ul>
+    <li>Check in days</li>
+    <li>More standups</li>
+    <li>Plan meeting times</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Sprint 4 (date)</summary>
 
   <h3>What went well</h3>
   <ul>
