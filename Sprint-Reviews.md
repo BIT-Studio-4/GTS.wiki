@@ -134,16 +134,24 @@
   <h2>Development</h2>
   <h3>What went well</h3>
   <ul>
-    <li>---</li>
+    <li>Prefabs and random item selling were simple</li>
+    <li>Colliders were easy to set up and apply</li>
+    <li>Crouch fundamentals were straightforward</li>
   </ul>
   <h3>Problems</h3>
   <ul>
-    <li>---</li>
+    <li>Discovering end solution for crouch animation was tricky</li>
+    <li>UI was difficult to get working correctly when scaling</li>
+    <li>Connecting to the API is troublesome due to waiting for the API to start up</li>
   </ul>
 
   <h2>New Priorities</h2>
-  <ol>
-    <li>---</li>
-  </ol>
+  <ul>
+    <li>HUD for menus and money</li>
+    <li>Player jump and sprint (with animations?)</li>
+    <li>More items/structures to purchase and place</li>
+    <li>Update API upon user actions</li>
+    <li>Develop CRUD handlers for API interactions</li>
+  </ul>
 
 </details>
