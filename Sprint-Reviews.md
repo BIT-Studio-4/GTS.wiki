@@ -110,18 +110,26 @@
   <h2>Priorities</h2>
   <h3>Done</h3>
   <ul>
-    <li>---</li>
+    <li>Brainstorm game ideas</li>
+    <li>Create coding standards</li>
+    <li>Create game manager object</li>
+    <li>Create object prefabs</li>
+    <li>Add collider to shelf object</li>
+    <li>Add action input to user interaction</li>
+    <li>Create inventory system</li>
+    <li>Create place item feature</li>
+    <li>Create stock shopping system</li>
+    <li>Add crouch ability</li>
+    <li>Link inventory to place item feature</li>
+    <li>Create random buying of stock</li>
+    <li>Connect example user from API to Unity</li>
   </ul>
 
   <h3>In Progress</h3>
-  <ul>
-    <li>---</li>
-  </ul>
+  <i>Everything assigned was completed this sprint!</i>
 
   <h3>Not Started</h3>
-  <ul>
-    <li>---</li>
-  </ul>
+  <i>Everything assigned was completed this sprint!</i>
   
   <h2>Development</h2>
   <h3>What went well</h3>
