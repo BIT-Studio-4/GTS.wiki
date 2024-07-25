@@ -14,3 +14,20 @@
 - Added prototype models (shelves, can, bottle, box)
 ### Changed
 - Player is now shorter
+
+***
+
+## v0.3.0
+### Added
+- Money
+- Shop menu to buy stock and structures
+- Inventory menu to see bought items
+- Ability to select items from the inventory, will show in players hand
+- Ability to place selected item
+- Placed stock randomly gets sold
+- Ability to crouch
+- Player will respawn if out of bounds
+### Changed
+- Moved player spawn location
+### Removed
+- Placeholder objects from middle of store
