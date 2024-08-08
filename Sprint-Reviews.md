@@ -155,3 +155,52 @@
   </ul>
 
 </details>
+
+<details>
+  <summary>Sprint 4 (July 26 - August 8)</summary>
+
+  <h2>Priorities</h2>
+  <h3>Done</h3>
+  <ul>
+    <li>HUD for menu controls and money</li>
+    <li>Stop player moving in UI</li>
+    <li>Fix mouse sensitivity</li>
+    <li>Make UI manager</li>
+    <li>Restrict API to authorized users</li>
+    <li>Make customers that buy stock</li>
+    <li>Show price too high feedback</li>
+    <li>Make items only placeable on shelves</li>
+    <li>Deploy new API</li>
+  </ul>
+
+  <h3>Not Started</h3>
+  <ul>
+    <li>Show sale price of items</li>
+  </ul>
+  
+  <h2>Development</h2>
+  <h3>What went well</h3>
+  <ul>
+    <li>Copying old work to get API authorization</li>
+    <li>Working with UI Toolkit, benefiting from knowledge of web development</li>
+    <li>Making UI manager was smooth</li>
+    <li>Working with UI manager to stop player from moving when menu is open</li>
+  </ul>
+  <h3>Problems</h3>
+  <ul>
+    <li>Did not get to implement any CI or QA features</li>
+    <li>Getting two types of price feedback to work together took lots of debugging to figure out</li>
+    <li>Needed lots of research, solved by doing research</li>
+    <li>Merging features at the end of sprint </li>
+  </ul>
+
+  <h2>New Priorities</h2>
+  <ul>
+    <li>Player jump and sprint (with animations?)</li>
+    <li>Create playtesting form</li>
+    <li>Automate build process</li>
+    <li>Add files to gitignore</li>
+    <li>Stop player from being able to softlock by buying the perfectly wrong amount</li>
+    <li>Connect game information to API</li>
+  </ul>
+</details>
