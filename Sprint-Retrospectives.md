@@ -74,7 +74,7 @@
 </details>
 
 <details>
-  <summary>Sprint 4 (date)</summary>
+  <summary>Sprint 4 (July 26 - August 8)</summary>
 
   <h3>What went well</h3>
   <ul>
