@@ -78,16 +78,21 @@
 
   <h3>What went well</h3>
   <ul>
-    <li>---</li>
+    <li>We all developed a feature</li>
+    <li>We all code reviewed</li>
+    <li>We met deadlines</li>
+    <li>Was the smoothest sprint we've had so far</li>
   </ul>
 
   <h3>Areas for improvement</h3>
   <ul>
-    <li>---</li>
+    <li>Sprint velocity (19) was a bit too high</li>
+    <li>Rebasing and merging features was a mess</li>
   </ul>
 
   <h3>Action plan</h3>
   <ul>
-    <li>---</li>
+    <li>Pick an order to merge features in and rebase them accordingly, to smooth out the merging to staging process</li>
+    <li>Make sprint plan with lower velocity (13)</li>
   </ul>
 </details>
