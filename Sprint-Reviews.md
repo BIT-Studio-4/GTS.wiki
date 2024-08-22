@@ -204,3 +204,48 @@
     <li>Connect game information to API</li>
   </ul>
 </details>
+
+<details>
+  <summary>Sprint 5 (August 9 - August 22)</summary>
+
+  <h2>Priorities</h2>
+  <h3>Done</h3>
+  <ul>
+    <li>Create playtesting form</li>
+    <li>Automate build process</li>
+    <li>Show sale price of items in inventory</li>
+    <li>Create ghost object to show where item is being placed</li>
+    <li>Limit specific user requests to accept only id</li>
+  </ul>
+
+  <h3>Not Finished</h3>
+    <li>Connect game information to API</li>
+
+  <h3>Not Started</h3>
+  <ul>
+    <li>Add files to gitignore (no longer planned)</li>
+    <li>Stop player from being able to softlock by buying the perfectly wrong amount</li>
+  </ul>
+  
+  <h2>Development</h2>
+  <h3>What went well</h3>
+  <ul>
+    <li>Automatic build process was easy to implement</li>
+    <li>Limiting API user requests was smooth</li>
+  </ul>
+  <h3>Problems</h3>
+  <ul>
+    <li>GitHub pull request bug where new reviews were stale, fixed by closing and reopening the pull request</li>
+    <li>Documentation for external services lack information</li>
+    <li>Making changes after fixing merge conflicts caused more conflicts, required manual resolution</li>
+  </ul>
+
+  <h2>New Priorities</h2>
+  <ul>
+    <li>Tell player not to place shelves on walls</li>
+    <li>Teach player how to play</li>
+    <li>Prevent softlocking</li>
+    <li>Show players why they are playing (storytelling/worldbuilding)</li>
+    <li>Give players a goal</li>
+  </ul>
+</details>
