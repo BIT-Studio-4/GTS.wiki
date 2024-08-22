@@ -96,3 +96,25 @@
     <li>Make sprint plan with lower velocity (13)</li>
   </ul>
 </details>
+
+<details>
+  <summary>Sprint 5 (August 9 - August 22)</summary>
+
+  <h3>What went well</h3>
+  <ul>
+    <li>Peer coding && asking for help (thanks christian)</li>
+    <li>Everybody participated</li>
+  </ul>
+
+  <h3>Areas for improvement</h3>
+  <ul>
+    <li>Underestimated complexity of issues</li>
+    <li>Getting things done before deadlines</li>
+  </ul>
+
+  <h3>Action plan</h3>
+  <ul>
+    <li>Investigate large issues to see if they need to be split up</li>
+    <li>Follow deadlines</li>
+  </ul>
+</details>
