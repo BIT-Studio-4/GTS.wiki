@@ -33,7 +33,7 @@
 - Placeholder objects from middle of store
 
 ***
-##v0.4.0
+## v0.4.0
 ### Added
 - Customers that buy stock
 - HUD which includes money and control tips
