@@ -31,3 +31,15 @@
 - Moved player spawn location
 ### Removed
 - Placeholder objects from middle of store
+
+***
+##v0.4.0
+### Added
+- Customers that buy stock
+- HUD which includes money and control tips
+### Changed
+- Items are only placeable on shelves
+- Shop menu shows "too expensive" before clicking buy
+### Fixed
+- Look sensitivity with both mouse and controller adjusted
+- Player can't move or look around when in a menu
