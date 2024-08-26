@@ -138,6 +138,90 @@
   </table>
 </details>
 
+<!-- 13th August 2024 - Stand Up Meeting -->
+<details>
+  <summary>13th August 2024 - Stand Up Meeting</summary>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>done</th>
+        <th>to do</th>
+        <th>barriers</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>christian</th>
+        <td> <!-- done -->
+          <li>game jam</li>
+        </td>
+        <td> <!-- to do -->
+          <li>automate builds</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>sleepy</li>
+          <li>sun is in his eyes</li>
+        </td>
+      </tr>
+      <tr>
+        <th>jenna</th>
+        <td> <!-- done -->
+          <li>game jam</li>
+        </td>
+        <td> <!-- to do -->
+          <li>api and database on server</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>sun in eyes</li>
+          <li>dissociation</li>
+        </td>
+      </tr>
+      <tr>
+        <th>john</th>
+        <td> <!-- done -->
+          <li>visited game jam</li>
+          <li>user stories</li>
+        </td>
+        <td> <!-- to do -->
+          <li>change api code</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>nothing, feeling good</li>
+        </td>
+      </tr>
+      <tr>
+        <th>josh</th>
+        <td> <!-- done -->
+          <li>game jammed</li>
+        </td>
+        <td> <!-- to do -->
+          <li>gitignore more files</li>
+          <li>ghost objects</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>a little tired? but not really sure</li>
+        </td>
+      </tr>
+      <tr>
+        <th>matt</th>
+        <td> <!-- done -->
+          <li>not much</li>
+        </td>
+        <td> <!-- to do -->
+          <li>choose some tasks</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>has visitor who always wants to game</li>
+          <li>malnourished</li>
+          <li>databases</li>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+
 <!-- 20th August 2024 - Stand Up Meeting -->
 <details>
   <summary>20th August 2024 - Stand Up Meeting</summary>
