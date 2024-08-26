@@ -41,167 +41,178 @@
   ***
 </details>
 
+<!-- 2nd August 2024 - Stand Up Meeting -->
 <details>
   <summary>2nd August 2024 - Stand Up Meeting</summary>
-  <h2>christian</h2>
-  <b>done</b>
-  <ul>
-    <li>Made UI Manager, put up for review</li>
-    <li>Reviewed John's authorization code and learned what it does</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>Review josh's thing</li>
-    <li>Maybe another</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>no barriers, pretty cool</li>
-  </ul>
-  <h2>matt</h2>
-  <b>done</b>
-  <ul>
-    <li>Made stock only placeable on flat surface of shelf</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>review josh's thing</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>time management</li>
-  </ul>
-  <h2>josh</h2>
-  <b>done</b>
-  <ul>
-    <li>Made customers that buy stock</li>
-    <li>Did other features too</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>Make review/s</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>very tired due to working the customers last night</li>
-  </ul>
-  <h2>keyra</h2>
-  <b>done</b>
-  <ul>
-    <li>Made HUD that shows tooltips and money</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>Review Matt's code</li>
-    <li>Make changes to HUD</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>woke up at 3am</li>
-  </ul>
-  <h2>john</h2>
-  <b>done</b>
-  <ul>
-    <li>Reviewed josh code</li>
-    <li>Showed christian API stuff</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>Review one of Josh's things</li>
-    <li>Maybe another</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>spent too much money</li>
-  </ul>
-  <h2>jenna</h2>
-  <b>done</b>
-  <ul>
-    <li>completed deployment of API</li>
-    <li>reviewed keyras stuff that she did</li>
-  </ul>
-  <b>to do</b>
-  <ul>
-    <li>re-review keyras thing</li>
-    <li>maybe another</li>
-  </ul>
-  <b>barriers</b>
-  <ul>
-    <li>wants to play games</li>
-  </ul>
-</details>
-
-<!-- 20th August 2024 Stand Up -->
-<details>
-  <summary>20th August 2024 - Stand Up Meeting</summary>
-  <table class="tg">
+  <table>
     <thead>
       <tr>
-        <th class="tg-0pky"></th>
-        <th class="tg-c3ow">christian</th>
-        <th class="tg-0pky">jenna</th>
-        <th class="tg-0pky">john</th>
-        <th class="tg-0pky">josh</th>
-        <th class="tg-0pky">keyra</th>
+        <th></th>
+        <th>done</th>
+        <th>to do</th>
+        <th>barriers</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <th class="tg-0lax">done</th>
-        <td class="tg-0lax">
+        <th>christian</th>
+        <td> <!-- done -->
+          <li>Made UI Manager, put up for review</li>
+          <li>Reviewed John's authorization code and learned what it does</li>
+        </td>
+        <td> <!-- to do -->
+          <li>Review josh's thing</li>
+          <li>Maybe another</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>no barriers, pretty cool</li>
+        </td>
+      </tr>
+      <tr>
+        <th>jenna</th>
+        <td> <!-- done -->
+          <li>completed deployment of API</li>
+          <li>reviewed keyras stuff that she did</li>
+        </td>
+        <td> <!-- to do -->
+          <li>re-review keyras thing</li>
+          <li>maybe another thing</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>wants to play games</li>
+        </td>
+      </tr>
+      <tr>
+        <th>john</th>
+        <td> <!-- done -->
+          <li>Reviewed josh code</li>
+          <li>Showed christian API stuff</li>
+        </td>
+        <td> <!-- to do -->
+          <li>Review one of Josh's things</li>
+          <li>Maybe another thing</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>spent too much money</li>
+        </td>
+      </tr>
+      <tr>
+        <th>josh</th>
+        <td> <!-- done -->
+          <li>Made customers that buy stock</li>
+          <li>Did other features too</li>
+        </td>
+        <td> <!-- to do -->
+          <li>Make review/s</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>very tired due to working the customers last night</li>
+        </td>
+      </tr>
+      <tr>
+        <th>keyra</th>
+        <td> <!-- done -->
+          <li>Made HUD that shows tooltips and money</li>
+        </td>
+        <td> <!-- to do -->
+          <li>Review Matt's code</li>
+          <li>Make changes to HUD</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>woke up at 3am</li>
+        </td>
+      </tr>
+      <tr>
+        <th>matt</th>
+        <td> <!-- done -->
+          <li>Made stock only placeable on flat surface of shelf</li>
+        </td>
+        <td> <!-- to do -->
+          <li>review josh's thing</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>time management</li>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<!-- 20th August 2024 - Stand Up Meeting -->
+<details>
+  <summary>20th August 2024 - Stand Up Meeting</summary>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>done</th>
+        <th>to do</th>
+        <th>barriers</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>christian</th>
+        <td> <!-- done -->
           <li>reviewed matt's thing</li>
         </td>
-        <td class="tg-0lax">
-          <li>continued to get api and database onto server</li>
-        </td>
-        <td class="tg-0lax">
-          <li>started reviewing christians thing</li>
-          <li>realised shit has to cross over to next sprint (got scope creeped)</li>
-        </td>
-        <td class="tg-0lax">
-          <li>nothing</li>
-        </td>
-        <td class="tg-0lax">
-          <li>finished error popup feature</li>
-        </td>
-      </tr>
-      <tr>
-        <th class="tg-0lax">to do</th>
-        <td class="tg-0lax">
+        <td> <!-- to do -->
           <li>review John's thing</li>
         </td>
-        <td class="tg-0lax">
-          <li>^ finish that</li>
-          <li>reviewing josh</li>
-        </td>
-        <td class="tg-0lax">
-          <li>assign christian as reviewer</li>
-        </td>
-        <td class="tg-0lax">
-          <li>review error pop up</li>
-          <li>generic scrum master tasks</li>
-        </td>
-        <td class="tg-0lax">
-          <li>testing standards</li>
-          <li>playtesting as a dev</li>
+        <td> <!-- barriers -->
+          <li>none, too cool</li>
         </td>
       </tr>
       <tr>
-        <th class="tg-0lax">barriers</th>
-        <td class="tg-0lax">
-          <li>none, too cool</li>
+        <th>jenna</th>
+        <td> <!-- done -->
+          <li>continued to get api and database onto server</li>
         </td>
-        <td class="tg-0lax">
+        <td> <!-- to do -->
+          <li>finish getting api and database onto server</li>
+          <li>reviewing josh</li>
+        </td>
+        <td> <!-- barriers -->
           <li>tired</li>
           <li>learning 3 brand new things</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>john</th>
+        <td> <!-- done -->
+          <li>started reviewing christians thing</li>
+          <li>realised shit has to cross over to next sprint (got scope creeped)</li>
+        </td>
+        <td> <!-- to do -->
+          <li>assign christian as reviewer</li>
+        </td>
+        <td> <!-- barriers -->
           <li>feel gross</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>josh</th>
+        <td> <!-- done -->
+          <li>nothing</li>
+        </td>
+        <td> <!-- to do -->
+          <li>review error pop up</li>
+          <li>generic scrum master tasks</li>
+        </td>
+        <td> <!-- barriers -->
           <li>stayed up til 2am playing cookie clicker</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>keyra</th>
+        <td> <!-- done -->
+          <li>finished error popup feature</li>
+        </td>
+        <td> <!-- to do -->
+          <li>testing standards</li>
+          <li>playtesting as a dev</li>
+        </td>
+        <td> <!-- barriers -->
           <li>in catch up mode from being sick</li>
           <li>tired</li>
           <li>having a great time</li>
@@ -214,75 +225,79 @@
 <!-- 23rd August Stand Up -->
 <details>
   <summary>23rd August 2024 - Stand Up Meeting</summary>
-  <table class="tg">
+  <table>
     <thead>
       <tr>
-        <th class="tg-0pky"></th>
-        <th class="tg-c3ow">christian</th>
-        <th class="tg-0pky">jenna</th>
-        <th class="tg-0pky">john</th>
-        <th class="tg-0pky">josh</th>
-        <th class="tg-0lax">matt</th>
+        <th></th>
+        <th>done</th>
+        <th>to do</th>
+        <th>barriers</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <th class="tg-0lax">done</th>
-        <td class="tg-0lax">
+        <th>christian</th>
+        <td> <!-- done -->
           <li>reviewed john's thing</li>
           <li>reviewed rebased thing</li>
         </td>
-        <td class="tg-0lax">
-          <li>worked on api database server</li>
-        </td>
-        <td class="tg-0lax">
-          <li>reviewed and merged christians thing</li>
-          <li>helped christian with reviewing api</li>
-        </td>
-        <td class="tg-0lax">
-          <li>rebased and merged branches</li>
-        </td>
-        <td class="tg-0lax">
-          <li>made prices display in inventory</li>
-        </td>
-      </tr>
-      <tr>
-        <th class="tg-0lax">to do</th>
-        <td class="tg-0lax">
+        <td> <!-- to do -->
           <li>planning</li>
         </td>
-        <td class="tg-0lax">
-          <li>^ finish that</li>
-        </td>
-        <td class="tg-0lax">
-          <li>testing things</li>
-        </td>
-        <td class="tg-0lax">
-          <li>retro review plan things</li>
-        </td>
-        <td class="tg-0lax">
-          <li>planning</li>
-        </td>
-      </tr>
-      <tr>
-        <th class="tg-0lax">barriers</th>
-        <td class="tg-0lax">
+        <td> <!-- barriers -->
           <li>has a drink that doesn't taste good</li>
           <li>had to get up early</li>
           <li>yawning a lot</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>jenna</th>
+        <td> <!-- done -->
+          <li>worked on api database server</li>
+        </td>
+        <td> <!-- to do -->
+          <li>finish api database server</li>
+        </td>
+        <td> <!-- barriers -->
           <li>documentation and shit everywhere</li>
           <li>is tired</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>john</th>
+        <td> <!-- done -->
+          <li>reviewed and merged christians thing</li>
+          <li>helped christian with reviewing api</li>
+        </td>
+        <td> <!-- to do -->
+          <li>testing things</li>
+        </td>
+        <td> <!-- barriers -->
           <li>time pressure</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>josh</th>
+        <td> <!-- done -->
+          <li>rebased and merged branches</li>
+        </td>
+        <td> <!-- to do -->
+          <li>retro review plan things</li>
+        </td>
+        <td> <!-- barriers -->
           <li>tired stressed</li>
           <li>eye itchy</li>
         </td>
-        <td class="tg-0lax">
+      </tr>
+      <tr>
+        <th>matt</th>
+        <td> <!-- done -->
+          <li>made prices display in inventory</li>
+        </td>
+        <td> <!-- to do -->
+          <li>planning</li>
+        </td>
+        <td> <!-- barriers -->
           <li>life</li>
           <li>time managing</li>
         </td>
