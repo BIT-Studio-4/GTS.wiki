@@ -221,6 +221,76 @@
   </table>
 </details>
 
+<!-- 16th August 2024 - Stand Up Meeting -->
+<details>
+  <summary>16th August 2024 - Stand Up Meeting</summary>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>done</th>
+        <th>to do</th>
+        <th>barriers</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>christian</th>
+        <td> <!-- done -->
+          <li>made github auto build when push to staging or main</li>
+          <li>help matt</li>
+        </td>
+        <td> <!-- to do -->
+          <li>reviewing matts display sale price</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>wanna play games</li>
+        </td>
+      </tr>
+      <tr>
+        <th>jenna</th>
+        <td> <!-- done -->
+          <li>started getting api and db on azure server</li>
+        </td>
+        <td> <!-- to do -->
+          <li>continue with azure server</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>burnt out</li>
+          <li>linux/ubuntu is confusing</li>
+          <li>docker doc is shit</li>
+        </td>
+      </tr>
+      <tr>
+        <th>john</th>
+        <td> <!-- done -->
+          <li>Created limit user requests to only id, not username. Since username can change</li>
+          <li>started connecting updated player into API</li>
+        </td>
+        <td> <!-- to do -->
+          <li>connect user to API. Which is larger than expected</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>hours yesterday troubleshooting made burnt out</li>
+        </td>
+      </tr>
+      <tr>
+        <th>josh</th>
+        <td> <!-- done -->
+          <li>ghost objects, very happy with it</li>
+        </td>
+        <td> <!-- to do -->
+          <li>write PR for ghost objdxt</li>
+          <li>review something</li>
+          <li>generic scrum master stuff</li>
+        </td>
+        <td> <!-- barriers -->
+          <li>Not here, brain not at full capacity</li>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
 <!-- 20th August 2024 - Stand Up Meeting -->
 <details>
