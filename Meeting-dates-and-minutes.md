@@ -99,7 +99,6 @@
   <ul>
     <li>woke up at 3am</li>
   </ul>
-
   <h2>john</h2>
   <b>done</b>
   <ul>
@@ -130,4 +129,164 @@
   <ul>
     <li>wants to play games</li>
   </ul>
+</details>
+
+<!-- 20th August 2024 Stand Up -->
+<details>
+  <summary>20th August 2024 - Stand Up Meeting</summary>
+  <table class="tg">
+    <thead>
+      <tr>
+        <th class="tg-0pky"></th>
+        <th class="tg-c3ow">christian</th>
+        <th class="tg-0pky">jenna</th>
+        <th class="tg-0pky">john</th>
+        <th class="tg-0pky">josh</th>
+        <th class="tg-0pky">keyra</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="tg-0lax">done</th>
+        <td class="tg-0lax">
+          <li>reviewed matt's thing</li>
+        </td>
+        <td class="tg-0lax">
+          <li>continued to get api and database onto server</li>
+        </td>
+        <td class="tg-0lax">
+          <li>started reviewing christians thing</li>
+          <li>realised shit has to cross over to next sprint (got scope creeped)</li>
+        </td>
+        <td class="tg-0lax">
+          <li>nothing</li>
+        </td>
+        <td class="tg-0lax">
+          <li>finished error popup feature</li>
+        </td>
+      </tr>
+      <tr>
+        <th class="tg-0lax">to do</th>
+        <td class="tg-0lax">
+          <li>review John's thing</li>
+        </td>
+        <td class="tg-0lax">
+          <li>^ finish that</li>
+          <li>reviewing josh</li>
+        </td>
+        <td class="tg-0lax">
+          <li>assign christian as reviewer</li>
+        </td>
+        <td class="tg-0lax">
+          <li>review error pop up</li>
+          <li>generic scrum master tasks</li>
+        </td>
+        <td class="tg-0lax">
+          <li>testing standards</li>
+          <li>playtesting as a dev</li>
+        </td>
+      </tr>
+      <tr>
+        <th class="tg-0lax">barriers</th>
+        <td class="tg-0lax">
+          <li>none, too cool</li>
+        </td>
+        <td class="tg-0lax">
+          <li>tired</li>
+          <li>learning 3 brand new things</li>
+        </td>
+        <td class="tg-0lax">
+          <li>feel gross</li>
+        </td>
+        <td class="tg-0lax">
+          <li>stayed up til 2am playing cookie clicker</li>
+        </td>
+        <td class="tg-0lax">
+          <li>in catch up mode from being sick</li>
+          <li>tired</li>
+          <li>having a great time</li>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<!-- 23rd August Stand Up -->
+<details>
+  <summary>23rd August 2024 - Stand Up Meeting</summary>
+  <table class="tg">
+    <thead>
+      <tr>
+        <th class="tg-0pky"></th>
+        <th class="tg-c3ow">christian</th>
+        <th class="tg-0pky">jenna</th>
+        <th class="tg-0pky">john</th>
+        <th class="tg-0pky">josh</th>
+        <th class="tg-0lax">matt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th class="tg-0lax">done</th>
+        <td class="tg-0lax">
+          <li>reviewed john's thing</li>
+          <li>reviewed rebased thing</li>
+        </td>
+        <td class="tg-0lax">
+          <li>worked on api database server</li>
+        </td>
+        <td class="tg-0lax">
+          <li>reviewed and merged christians thing</li>
+          <li>helped christian with reviewing api</li>
+        </td>
+        <td class="tg-0lax">
+          <li>rebased and merged branches</li>
+        </td>
+        <td class="tg-0lax">
+          <li>made prices display in inventory</li>
+        </td>
+      </tr>
+      <tr>
+        <th class="tg-0lax">to do</th>
+        <td class="tg-0lax">
+          <li>planning</li>
+        </td>
+        <td class="tg-0lax">
+          <li>^ finish that</li>
+        </td>
+        <td class="tg-0lax">
+          <li>testing things</li>
+        </td>
+        <td class="tg-0lax">
+          <li>retro review plan things</li>
+        </td>
+        <td class="tg-0lax">
+          <li>planning</li>
+        </td>
+      </tr>
+      <tr>
+        <th class="tg-0lax">barriers</th>
+        <td class="tg-0lax">
+          <li>has a drink that doesn't taste good</li>
+          <li>had to get up early</li>
+          <li>yawning a lot</li>
+        </td>
+        <td class="tg-0lax">
+          <li>documentation and shit everywhere</li>
+          <li>is tired</li>
+        </td>
+        <td class="tg-0lax">
+          <li>time pressure</li>
+        </td>
+        <td class="tg-0lax">
+          <li>tired stressed</li>
+          <li>eye itchy</li>
+        </td>
+        <td class="tg-0lax">
+          <li>life</li>
+          <li>time managing</li>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </details>
