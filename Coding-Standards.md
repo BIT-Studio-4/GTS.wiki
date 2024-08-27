@@ -168,7 +168,7 @@ router.delete("/my/user", deleteUser);
 # Github
 
 ## Naming Conventions
-- Branches: kebab-case (prefix with sprint number, e.g. 6-make-things)
+- Branches: kebab-case (prefix with sprint number, e.g. `6-make-things`)
 - Wiki Pages: Title Case
 - Pull Request/Issue Titles: Sentence case
 <br/>
