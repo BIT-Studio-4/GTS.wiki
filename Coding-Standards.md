@@ -10,8 +10,6 @@
 ### Unity
 - Objects: Plain Text
 - Scripts: PascalCase
-### GitHub
-- Branches: kebab-case
 <br/>
 
 ## Code Structure
