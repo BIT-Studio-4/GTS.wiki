@@ -11,7 +11,7 @@
 - Objects: Plain Text
 - Scripts: PascalCase
 ### GitHub
-- Branches kebab-case
+- Branches: kebab-case
 <br/>
 
 ## Code Structure
