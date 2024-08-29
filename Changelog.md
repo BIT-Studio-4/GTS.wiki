@@ -33,6 +33,7 @@
 - Placeholder objects from middle of store
 
 ***
+
 ## v0.4.0
 ### Added
 - Customers that buy stock
@@ -43,3 +44,11 @@
 ### Fixed
 - Look sensitivity with both mouse and controller adjusted
 - Player can't move or look around when in a menu
+
+***
+
+## v0.5.0
+### Added
+- Sale prices display in inventory for each stock item
+- Error popup to inform players they cannot place an object
+- Ghost object shows when holding an items and looking at something within interaction distance
