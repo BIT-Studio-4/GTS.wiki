@@ -52,3 +52,15 @@
 - Sale prices display in inventory for each stock item
 - Error popup to inform players they cannot place an object
 - Ghost object shows when holding an items and looking at something within interaction distance
+
+*** 
+
+## v0.6.0
+### Added
+* Player can run and jump
+* Error popup when trying to place an item on a non-flat surface
+* Customers walk around outside
+
+### Changed
+* Shelves can only be place on the ground, in store
+* Softlock prevention - you cannot buy shelves without stock or leftover money
