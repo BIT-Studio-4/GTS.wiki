@@ -118,3 +118,25 @@
     <li>Follow deadlines</li>
   </ul>
 </details>
+
+<details>
+  <summary>Sprint 6 (August 23 - September 5)</summary>
+
+  ### What went well
+  - We like friday-friday sprint timeline
+  - Everybody participated
+  - Problem solving
+
+  ### Areas for improvement
+  - Communicating amongst everyone during planning stage
+  - Trying to pick up tasks after deadling led to mixed results and extra bloat
+  - Attentiveness during meetings
+  - Trying to do hotfix, deployment, retro and review all on tuesday is too much
+
+  ### Action plan
+  - Continue to use friday-centric sprint timelines
+  - Continuous communication, taking notes on future tasks
+  - Keep work post-deadline to a minimum
+  - Holding each other accountable
+    
+</details>
