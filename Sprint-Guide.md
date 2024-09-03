@@ -1,9 +1,9 @@
 ## Sprint timeline
 ### Week 1
 Friday~ Sprint plan <br/>
-Thursday~ Code deadline
 ### Week 2
-Monday~ Code reviewed & merged deadline <br/>
+Friday~ Code deadline (before class) - start code reviews
+Monday~ Code reviewed & merged deadline - do hotfixes
 Tuesday~ Sprint Review, Deploy and Retrospective <br/>
 
 ## Sprint complexity and velocity
