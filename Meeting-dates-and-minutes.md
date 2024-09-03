@@ -459,3 +459,12 @@
     </tbody>
   </table>
 </details>
+
+<details>
+  <summary> 3rd September 2024 - Sprint Review and Retro </summary>
+  8:30pm - 9:30 <br />
+  Attendees: John, Jenna, Josh, Christian, Keyra (all online) <br />
+  Unexplained Absence: Matt
+
+  ***
+</details>
