@@ -249,3 +249,46 @@
     <li>Give players a goal</li>
   </ul>
 </details>
+
+<details>
+  <summary>Sprint 6 (August 23 - September 5)</summary>
+  
+  ## Priorities
+  ### Done
+  - Prevent softlocking when player tries to spend all money on shelves
+  - Tell player not to place shelves on walls
+  - Customers walk around outside
+  - Run and jump ability
+  - Prevent shelves being placed on shelves
+  - Deploy API with Azure and Docker
+  - Update API whenever player stats change
+
+  ### Not Started
+  - Give players a goal
+  - Teach player how to play
+  - Bulk buy stock
+  
+  ## Development
+  ### What went well
+  - Some priorities got done
+  - Run and jump is a very simple task so it was smooth
+  - Accidentally implemented only being able to place objects inside store
+  - Error pop ups was easy
+  - Discovered cool method to get fields/properties from any type of object
+
+  ### Problems
+  - Not everything got done
+  - Scope creep
+  - Docker is very hard to work with, too many extra steps
+
+  ### New Priorities
+  - Give players a goal (earning money)
+  - Teach player how to play (tutorial)
+  - Bulk buy stock
+  - Grid assisted placement
+  - Automatic builds on hotfix branches
+  - Fix database connection to API
+  - Show version in game
+  - Automatic testing for API
+  
+</details>
