@@ -4,8 +4,7 @@ Friday~ Sprint plan <br/>
 Thursday~ Code deadline
 ### Week 2
 Monday~ Code reviewed & merged deadline <br/>
-Tuesday~ Sprint Review and Retrospective <br/>
-Wednesday~ Deploy
+Tuesday~ Sprint Review, Deploy and Retrospective <br/>
 
 ## Sprint complexity and velocity
 ### Complexity values
