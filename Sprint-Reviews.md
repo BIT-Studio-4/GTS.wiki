@@ -314,9 +314,9 @@
   - Displaying version number was easy
 
   ### Problems
-  - Figuring out how to make a grid based building system that isn't global, solved by finding 
+  - Figuring out how to make a grid based building system that isn't global, solved by finding the grid component
   - Figuring out how to check player progress to automatically update tutorial, did not solve
-  - Writing code based in a system written by someone else is a slight challenge 
+  - Writing code in a system written by someone else is a challenge 
 
   ### New Priorities
   - Controller support for GUI
@@ -325,5 +325,6 @@
   - Show what tab is actively open
   - Multiplier button UX
   - Validation for user input in API
+  - Show all controls in pause menu
   
 </details>
