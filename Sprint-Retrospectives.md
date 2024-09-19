@@ -145,12 +145,18 @@
   <summary>Sprint 7 (September 6 - September 19)</summary>
 
   ### What went well
-  - 
+  - Everybody participated
+  - Everything was finished
+  - Peer coding, a walk in the park
 
   ### Areas for improvement
-  - 
+  - Working after deadlines is still common practice with us
+  - Balancing work with other work and life
+  - Writing code that can be easily interpreted when revisiting
 
   ### Action plan
-  - 
+  - Plan less work if needed
+  - More peer coding
+  - Consider renaming variables and documenting/commenting
     
 </details>
