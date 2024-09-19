@@ -140,3 +140,17 @@
   - Holding each other accountable
     
 </details>
+
+<details>
+  <summary>Sprint 7 (September 6 - September 19)</summary>
+
+  ### What went well
+  - 
+
+  ### Areas for improvement
+  - 
+
+  ### Action plan
+  - 
+    
+</details>
