@@ -304,7 +304,7 @@
   - Pause menu and quit button
   - Grid assisted structure placement
   - Automatic API testing
-  - Store total cost color feedback updates when money updates
+  - Total cost in Store updates colour when money updates
   
   ## Development
   ### What went well
