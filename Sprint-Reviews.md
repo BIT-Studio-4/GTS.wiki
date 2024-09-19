@@ -292,3 +292,38 @@
   - Automatic testing for API
   
 </details>
+
+<details>
+  <summary>Sprint 7 (September 6 - September 19)</summary>
+  
+  ## Priorities
+  ### Done
+  - Version number shows in game
+  - Tutorial text at start of game
+  - Bulk buy stock
+  - Pause menu and quit button
+  - Grid assisted structure placement
+  - Automatic API testing
+  - Store total cost color feedback updates when money updates
+  
+  ## Development
+  ### What went well
+  - All features/tasks got done
+  - Total cost money color update, and auto build in hotfix branch was easy
+  - API testing mostly straightforward
+  - Displaying version number was easy
+
+  ### Problems
+  - Figuring out how to make a grid based building system that isn't global, solved by finding 
+  - Figuring out how to check player progress to automatically update tutorial, did not solve
+  - Writing code based in a system written by someone else is a slight challenge 
+
+  ### New Priorities
+  - Controller support for GUI
+  - Being able to walk slower
+  - Tutorial/goal updates automatically
+  - Show what tab is actively open
+  - Multiplier button UX
+  - Validation for user input in API
+  
+</details>
