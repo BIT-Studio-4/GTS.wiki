@@ -11,5 +11,7 @@
   **How To Replicate:** Press rotate object buttons, look in console for `1` and `-1`
 
 ## UX
-- **Summary:** Controller keybinds are weird and virtual cursor sucks<br/>
+- **Summary:** Controller keybinds are weird and virtual cursor sucks <br/>
   **How To Replicate:** Try playing on controller :)
+- **Summary:** Game has no sound feedback <br/>
+  **How To Replicate:** Play game
