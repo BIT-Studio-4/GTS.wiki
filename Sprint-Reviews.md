@@ -328,3 +328,32 @@
   - Show all controls in pause menu
   
 </details>
+
+<details>
+  <summary>Sprint 8 (September 20 - September 27)</summary>
+  
+  ## Priorities
+  ### Done
+  - Controller support for GUI
+  - Being able to walk slower
+  - Show what tab is actively open
+  - Validation for user input in API
+
+  ### Not finished
+  - Tutorial/goal updates automatically
+
+  ### Not started
+  - Multiplier button UX
+  - Show all controls in pause menu
+  
+  ## Development
+  ### What went well
+  - 
+
+  ### Problems
+  - 
+
+  ### New Priorities
+  - 
+  
+</details>
