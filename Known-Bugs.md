@@ -8,6 +8,8 @@
 
 ## Gameplay
 - Model UVs get messed up by ghost object
+- **Summary:** on controller, UI button presses twice (on press and on release) <br/>
+  **How To Replicate:** press a GUI button while using controller
 
 ## DX
 - 
