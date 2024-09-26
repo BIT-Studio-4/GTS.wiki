@@ -348,12 +348,14 @@
   
   ## Development
   ### What went well
-  - 
+  - Validation for user input in API simple
 
   ### Problems
-  - 
+  - Regex error statements are less than optimal
 
   ### New Priorities
-  - 
+  - Add sound to game
+  - Add checkout to game
+  - Fix material bug
   
 </details>
