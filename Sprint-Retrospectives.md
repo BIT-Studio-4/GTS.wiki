@@ -162,6 +162,20 @@
 </details>
 
 <details>
+  <summary>Sprint 8 (September 20 - September 27)</summary>
+
+  ### What went well
+  - We did a pretty good job for half a sprint
+
+  ### Areas for improvement
+  - Did not do retrospective
+
+  ### Action plan
+  - Do retrospective and improve time management
+    
+</details>
+
+<details>
   <summary>Sprint 9 (October 15 - October 28)</summary>
 
   ### What went well
