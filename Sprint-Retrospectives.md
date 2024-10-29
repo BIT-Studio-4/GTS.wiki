@@ -160,3 +160,20 @@
   - Consider renaming variables and documenting/commenting
     
 </details>
+
+<details>
+  <summary>Sprint 9 (October 15 - October 28)</summary>
+
+  ### What went well
+  - We got some things done
+  - We communicate
+
+  ### Areas for improvement
+  - Time management
+  - Going out of scope
+
+  ### Action plan
+  - Make a managable MVP for sprint tasks
+  - MVP!!
+    
+</details>
