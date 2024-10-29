@@ -359,3 +359,36 @@
   - Fix material bug
   
 </details>
+
+<details>
+  <summary>Sprint 9 (October 15 - October 28)</summary>
+  
+  ## Priorities
+  ### Done
+  - Fix controller support
+  - Fix material bug
+  - Save states
+
+  ### Not finished
+  - UI UX
+  - Unit tests
+
+  ### Not started
+  - Reactive tutorial
+  
+  ## Development
+  ### What went well
+  - Hotfixing was efficient and effective
+  - Request methods for API saving was a lot smoother than expected
+  - Making models use one material was easy (fixing ghost object)
+
+  ### Problems
+  - Went out of scope, large issue (save system)
+  - Pushing unrelated changes to branches, solved by manually undoing
+
+  ### New Priorities
+  - Make load system
+  - UI menu unlock/lock mouse system
+  - Dev cheat console
+  
+</details>
